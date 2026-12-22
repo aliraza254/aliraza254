@@ -1,39 +1,30 @@
-<!-- Animated Header -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=30&duration=4000&color=00C2FF&center=true&vCenter=true&width=800&lines=Muhammad+Ali+Raza;Full+Stack+Web+Developer;Scalable+Web+Applications;Automation+Systems;SaaS+Platforms" />
-</p>
+# Muhammad Ali Raza
 
----
+**Senior Full-Stack Web Developer** | 5+ years building production web apps, custom APIs, WordPress systems, and AI/automation workflows.
 
-## About Me
+Focused on Laravel, React, Next.js, TypeScript, Node.js, WordPress, Docker, and automation platforms (n8n, GoHighLevel, AI integrations).
 
-𝗜 𝗮𝗺 𝗮𝗻 𝗲𝘅𝗽𝗲𝗿𝘁 𝗮𝗻𝗱 𝗮 𝗹𝗲𝗮𝗿𝗻𝗲𝗿.
+## Featured Projects
 
-I believe that good code is useless if it doesn't help a business grow. That is why I am not just a full-stack developer. My journey is about bridging the gap between building products and selling them. I have walked this path myself. I co-founded, scaled, and successfully sold our Web Tool. I now use that hands-on experience to help other businesses succeed.
+| Project | Stack | What it does |
+| :--- | :--- | :--- |
+| [cliper-ai](https://github.com/aliraza254/cliper-ai) | React 19, TypeScript, Hono, Drizzle, PostgreSQL, Gemini, Docker | AI video highlight discovery, resumable R2 multipart uploads, and interactive 2D canvas editor. |
+| [track-kar-2.0](https://github.com/aliraza254/track-kar-2.0) | Tauri v2 (Rust), React 18, TypeScript, Supabase | Real-time attendance and screen-activity tracker with Rust input hooks and admin ledger portal. |
+| [Tools-Dashboard](https://github.com/aliraza254/Tools-Dashboard) | WordPress, PHP, REST API | Turns WordPress into a secured headless CMS API (`dashboard/v1`) with API-key auth and request logs. |
+| [beerent-api-integration](https://github.com/aliraza254/beerent-api-integration) | WordPress, PHP, WPML, REST API | Batch property sync, live booking/availability checks, and cross-language favorites for BeeRent. |
 
-I don't just fix bugs or build websites. I build systems that bring in clients. If you are looking for a developer who understands business, 𝗹𝗲𝘁’𝘀 𝗰𝗼𝗻𝗻𝗲𝗰𝘁.
+## Open Source Contributions
 
----
+- [enescingoz/awesome-n8n-templates#409](https://github.com/enescingoz/awesome-n8n-templates/pull/409) (open): Added a GoHighLevel webhook to API v2 two-way contact sync template with header auth, loop prevention, and payload sanitization.
 
 ## Tech Stack
 
-<p align="">
-  <img src="https://skillicons.dev/icons?i=laravel,nextjs,react,php,nodejs,js,ts,tailwind,html,css,mysql,postgres,docker,nginx,git,wordpress,n8n" />
+<p>
+  <img src="https://skillicons.dev/icons?i=laravel,php,nextjs,react,nodejs,ts,js,tailwind,wordpress,mysql,postgres,supabase,docker,nginx,git" />
 </p>
-
----
 
 ## Connect
 
-<p align="">
-  <a href="https://github.com/aliraza254">
-    <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://www.linkedin.com/in/muhammad-ali-raza-449587230/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-  </a>
-</p>
-
----
-
-Building systems that scale, automate, and perform.
+- [LinkedIn](https://www.linkedin.com/in/muhammad-ali-raza-449587230/)
+- [X (@ranaaliraza254)](https://x.com/ranaaliraza254)
+- [GitHub](https://github.com/aliraza254)
