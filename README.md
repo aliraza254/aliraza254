@@ -16,6 +16,7 @@ Focused on Laravel, React, Next.js, TypeScript, Node.js, WordPress, Docker, and 
 
 ## Open Source Contributions
 
+- [mohmad-dev/rtlguard#17](https://github.com/mohmad-dev/rtlguard/pull/17) (merged): Added Twig (`.twig` / `.html.twig`) scanning using offset-preserving null-byte masking with zero new dependencies (`72/72` tests passing).
 - [ChurchCRM/CRM#14085](https://github.com/ChurchCRM/CRM/pull/14085) (merged): Updated CI database healthchecks to poll every 1s during startup (`start_interval: 1s`) with a Node tooling test.
 - [enescingoz/awesome-n8n-templates#409](https://github.com/enescingoz/awesome-n8n-templates/pull/409) (open): Added a GoHighLevel webhook to API v2 two-way contact sync template with header auth, loop prevention, and payload sanitization.
 
